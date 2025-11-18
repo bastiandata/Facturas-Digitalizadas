@@ -1,0 +1,20 @@
+# Ignore raw data files (do NOT upload sensitive PDFs/TXT)
+TXT/
+debug_img/
+*.pdf
+*.PDF
+
+# Ignore generated Excel outputs
+Facturas_OCR_Estructurado.xlsx
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
